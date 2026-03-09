@@ -305,10 +305,10 @@ export function Projects() {
                                     <div className="text-2xl font-display font-bold text-white tracking-tight">{project.stats}</div>
                                 </div>
 
-                                <a href={project.url} target="_blank" rel="noopener noreferrer" className="mt-4 w-full group/btn flex items-center justify-between px-6 py-4 bg-white/5 border border-white/10 rounded-2xl hover:bg-white hover:text-black transition-all">
-                                    <span className="font-bold tracking-wider text-xs uppercase">View Protocol</span>
+                                <Link href={"/work/" + project.name.toLowerCase().replace(/\s+/g, '-')} className="mt-4 w-full group/btn flex items-center justify-between px-6 py-4 bg-white/5 border border-white/10 rounded-2xl hover:bg-white hover:text-black transition-all">
+                                    <span className="font-bold tracking-wider text-xs uppercase">View Case Study</span>
                                     <ExternalLink className="w-4 h-4 text-slate-500 group-hover/btn:text-black transition-colors" />
-                                </a>
+                                </Link>
                             </div>
                         </div>
                     </motion.div>
